@@ -1,0 +1,26 @@
+feature,missing_count,missing_pct,imputation_used,missingness_flag,recommendation_before_modeling
+gender,0,0.0,no,ok,No special missingness action required.
+family_type,20,0.0012279099008831128,no,ok,No special missingness action required.
+left_israel_original,0,0.0,no,ok,No special missingness action required.
+aliyah_year,0,0.0,no,ok,No special missingness action required.
+leave_year,1332537,81.81176877965403,no,>10%,Expected missingness for censored observations; do not impute as a covariate. Use to derive survival duration for event rows.
+inflation_pct_at_aliyah,0,0.0,no,ok,No special missingness action required.
+unemployment_pct_at_aliyah,0,0.0,no,ok,No special missingness action required.
+age_at_aliyah,0,0.0,no,ok,No special missingness action required.
+profession_bucket,2375,0.14581430072986964,no,ok,No special missingness action required.
+implied_employability_score,406503,24.9574529219344,no,>10%,Requires imputation or missingness sensitivity before modeling.
+mean_service_typicality_filled,0,0.0,yes,ok,Use imputed/fill-coded feature as intended.
+used_voucher_less_courses,0,0.0,no,ok,No special missingness action required.
+used_employment_promotion,0,0.0,no,ok,No special missingness action required.
+used_employment_center_referral,0,0.0,no,ok,No special missingness action required.
+used_voucher_request,0,0.0,no,ok,No special missingness action required.
+used_supplementary_courses_aid,0,0.0,no,ok,No special missingness action required.
+used_income_guarantee,0,0.0,no,ok,No special missingness action required.
+used_artist_aid,0,0.0,no,ok,No special missingness action required.
+used_advanced_hebrew,0,0.0,no,ok,No special missingness action required.
+used_entrepreneurship_request,0,0.0,no,ok,No special missingness action required.
+used_student_authority,0,0.0,no,ok,No special missingness action required.
+gdp_gap_ratio,21197,1.301400308450967,no,ok,No special missingness action required.
+jewish_population_log,5470,0.33583335789153135,no,ok,No special missingness action required.
+passport_strength_score,179909,11.045602117898998,no,>10%,Requires imputation or missingness sensitivity before modeling.
+antisemitism_score,3664,0.22495309384178624,no,ok,No special missingness action required.

@@ -1,0 +1,26 @@
+feature,presentation_label,feature_role,used_for_psm,used_for_hazard
+gender,Gender,Important Control Variable,True,True
+family_type,Family type,Important Control Variable,True,True
+left_israel_original,Departure event,Outcome Variable,False,False
+aliyah_year,Aliyah year,Important Control Variable,True,True
+leave_year,Leave year,Outcome Variable,False,False
+inflation_pct_at_aliyah,Inflation,Important Control Variable,True,True
+unemployment_pct_at_aliyah,Unemployment,Important Control Variable,True,True
+age_at_aliyah,Age at Aliyah,Important Control Variable,True,True
+profession_bucket,Profession group,Important Control Variable,True,True
+implied_employability_score,Employability,Important Control Variable,True,True
+mean_service_typicality_filled,Service timing,Service/Treatment Variable,False,True
+used_voucher_less_courses,Non-voucher courses,Service/Treatment Variable,False,True
+used_employment_promotion,Employment promotion,Service/Treatment Variable,False,True
+used_employment_center_referral,Employment center,Service/Treatment Variable,False,True
+used_voucher_request,Voucher request,Service/Treatment Variable,False,True
+used_supplementary_courses_aid,Course aid,Service/Treatment Variable,False,True
+used_income_guarantee,Income guarantee,Service/Treatment Variable,False,True
+used_artist_aid,Artist aid,Service/Treatment Variable,False,True
+used_advanced_hebrew,Advanced Hebrew,Service/Treatment Variable,False,True
+used_entrepreneurship_request,Entrepreneurship,Service/Treatment Variable,False,True
+used_student_authority,Student Authority,Service/Treatment Variable,False,True
+gdp_gap_ratio,GDP gap,Core Predictor,True,True
+jewish_population_log,Jewish community,Core Predictor,True,True
+passport_strength_score,Passport strength,Core Predictor,True,True
+antisemitism_score,Antisemitism,Core Predictor,True,True

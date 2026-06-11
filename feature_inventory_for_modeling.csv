@@ -1,0 +1,102 @@
+feature_name,feature_group,conceptual_cluster,data_type,description,source,modeling_role_note
+immigrant_id,ID fields,Identifier,int64,,,Unique row identifier; not a modeling feature.
+original_aliyah_year,Administrative variables,Administrative,int64,,,"Codes, labels, source flags, or provenance metadata."
+birth_year,Post-Aliyah features,Demographic,int64,,,"Individual demographic, household, profession, and employability construct."
+gender,Post-Aliyah features,Demographic,object,,,"Individual demographic, household, profession, and employability construct."
+family_type,Post-Aliyah features,Demographic,object,,,"Individual demographic, household, profession, and employability construct."
+origin_country_code,Administrative variables,Administrative,float64,,,"Codes, labels, source flags, or provenance metadata."
+origin_country,Administrative variables,Administrative,object,,,"Codes, labels, source flags, or provenance metadata."
+profession_code,Administrative variables,Administrative,float64,,,"Codes, labels, source flags, or provenance metadata."
+profession_description,Administrative variables,Administrative,object,,,"Codes, labels, source flags, or provenance metadata."
+used_courses_without_vouchers_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+courses_without_vouchers_assistance_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+course_without_voucher_code,Administrative variables,Administrative,float64,,,"Codes, labels, source flags, or provenance metadata."
+course_without_voucher_description,Administrative variables,Administrative,object,,,"Codes, labels, source flags, or provenance metadata."
+used_employment_promotion_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+employment_promotion_last_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_employment_center_referral_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+employment_center_latest_assistance_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_voucher_request_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+voucher_request_last_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+voucher_course_code,Administrative variables,Administrative,float64,,,"Codes, labels, source flags, or provenance metadata."
+voucher_course_description,Administrative variables,Administrative,object,,,"Codes, labels, source flags, or provenance metadata."
+used_supplementary_courses_aid_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+supplementary_courses_aid_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_income_guarantee_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+income_guarantee_assistance_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_artist_aid_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+artist_aid_latest_execution_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_advanced_hebrew_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+advanced_hebrew_execution_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_entrepreneurship_request_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+entrepreneurship_request_last_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+used_student_authority_original,Treatment variables,Services,int64,,,Post-Aliyah service-use treatment construct.
+student_authority_last_assistance_year,Post-Aliyah features,Integration,float64,,,Service timing/intensity and integration-support construct.
+left_israel_original,Outcome variables,Outcome,int64,,,Departure timing/status outcome construct.
+original_leave_year,Outcome variables,Outcome,float64,,,Departure timing/status outcome construct.
+source_file,Administrative variables,Administrative,object,,,"Codes, labels, source flags, or provenance metadata."
+aliyah_year,Post-Aliyah features,Temporal,int64,Aliyah year.,all_features_by_id.csv.zip; Post-Aliyah service/macro all-features ZIP,Cohort timing construct.
+leave_year,Outcome variables,Outcome,float64,Leave year.,all_features_by_id.csv.zip; Post-Aliyah service/macro all-features ZIP,Departure timing/status outcome construct.
+macro_window_end_year,Post-Aliyah features,Economic,int64,Macro window end year.,all_features_by_id.csv.zip; Israel macro observation window,Origin or Israel macroeconomic context.
+inflation_pct_at_aliyah,Post-Aliyah features,Economic,float64,Inflation pct at aliyah.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+unemployment_pct_at_aliyah,Post-Aliyah features,Economic,float64,Unemployment pct at aliyah.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+avg_inflation_pct_first5yr,Post-Aliyah features,Economic,float64,Avg inflation pct first5yr.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+avg_unemployment_pct_first5yr,Post-Aliyah features,Economic,float64,Avg unemployment pct first5yr.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+inflation_pct_at_window_end,Post-Aliyah features,Economic,float64,Inflation pct at window end.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+unemployment_pct_at_window_end,Post-Aliyah features,Economic,float64,Unemployment pct at window end.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+inflation_trend_improving,Post-Aliyah features,Economic,float64,Inflation trend improving.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+unemployment_trend_improving,Post-Aliyah features,Economic,float64,Unemployment trend improving.,all_features_by_id.csv.zip; Israel macro condition,Origin or Israel macroeconomic context.
+age_at_aliyah,Post-Aliyah features,Demographic,int64,Age at aliyah.,all_features_by_id.csv.zip; Employability feature,"Individual demographic, household, profession, and employability construct."
+profession_bucket,Post-Aliyah features,Demographic,float64,Profession bucket.,all_features_by_id.csv.zip; Employability feature,"Individual demographic, household, profession, and employability construct."
+emp_weight_age,Post-Aliyah features,Demographic,float64,Emp weight age.,all_features_by_id.csv.zip; Employability weighting,"Individual demographic, household, profession, and employability construct."
+emp_weight_sex,Post-Aliyah features,Demographic,float64,Emp weight sex.,all_features_by_id.csv.zip; Employability weighting,"Individual demographic, household, profession, and employability construct."
+emp_weight_profession,Post-Aliyah features,Demographic,float64,Emp weight profession.,all_features_by_id.csv.zip; Employability weighting,"Individual demographic, household, profession, and employability construct."
+emp_weight_family,Post-Aliyah features,Demographic,float64,Emp weight family.,all_features_by_id.csv.zip; Employability weighting,"Individual demographic, household, profession, and employability construct."
+implied_employability_score,Post-Aliyah features,Demographic,float64,Implied employability score.,all_features_by_id.csv.zip; Employability feature,"Individual demographic, household, profession, and employability construct."
+num_services_used,Post-Aliyah features,Integration,int64,Num services used.,all_features_by_id.csv.zip; Absorption-service usage,Service timing/intensity and integration-support construct.
+n_services_scored,Post-Aliyah features,Integration,int64,N services scored.,all_features_by_id.csv.zip; Absorption-service usage,Service timing/intensity and integration-support construct.
+mean_service_typicality,Post-Aliyah features,Integration,float64,Mean service typicality.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+mean_service_typicality_filled,Post-Aliyah features,Integration,float64,Mean service typicality filled.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+used_voucher_less_courses,Treatment variables,Services,int64,Used voucher less courses.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_employment_promotion,Treatment variables,Services,int64,Used employment promotion.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_employment_center_referral,Treatment variables,Services,int64,Used employment center referral.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_voucher_request,Treatment variables,Services,int64,Used voucher request.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_supplementary_courses_aid,Treatment variables,Services,int64,Used supplementary courses aid.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_income_guarantee,Treatment variables,Services,int64,Used income guarantee.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_artist_aid,Treatment variables,Services,int64,Used artist aid.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_advanced_hebrew,Treatment variables,Services,int64,Used advanced hebrew.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_entrepreneurship_request,Treatment variables,Services,int64,Used entrepreneurship request.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+used_student_authority,Treatment variables,Services,int64,Used student authority.,all_features_by_id.csv.zip; Absorption-service usage flag,Post-Aliyah service-use treatment construct.
+typicality_voucher_less_courses,Post-Aliyah features,Integration,float64,Typicality voucher less courses.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_employment_promotion,Post-Aliyah features,Integration,float64,Typicality employment promotion.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_employment_center_referral,Post-Aliyah features,Integration,float64,Typicality employment center referral.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_voucher_request,Post-Aliyah features,Integration,float64,Typicality voucher request.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_supplementary_courses_aid,Post-Aliyah features,Integration,float64,Typicality supplementary courses aid.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_income_guarantee,Post-Aliyah features,Integration,float64,Typicality income guarantee.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_artist_aid,Post-Aliyah features,Integration,float64,Typicality artist aid.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_advanced_hebrew,Post-Aliyah features,Integration,float64,Typicality advanced hebrew.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_entrepreneurship_request,Post-Aliyah features,Integration,float64,Typicality entrepreneurship request.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+typicality_student_authority,Post-Aliyah features,Integration,float64,Typicality student authority.,all_features_by_id.csv.zip; Absorption-service timing typicality,Service timing/intensity and integration-support construct.
+gdp_origin_ppp,Pre-Aliyah features,Economic,float64,Origin-country GDP per capita PPP aligned to the pre-Aliyah period.,World Bank WDI PPP and Maddison historical reconstruction,Origin or Israel macroeconomic context.
+gdp_source_flag,Administrative variables,Administrative,object,Source/provenance flag for gdp source flag.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+gdp_missing_flag,Pre-Aliyah features,Economic,bool,Missingness indicator for gdp.,Derived during feature consolidation or retained from source feature table,Origin or Israel macroeconomic context.
+gdp_gap_ratio,Pre-Aliyah features,Economic,float64,Ratio of origin-country GDP PPP to Israel GDP PPP.,World Bank/Maddison source-consistent GDP gap feature table,Origin or Israel macroeconomic context.
+gdp_gap_absolute,Pre-Aliyah features,Economic,float64,Absolute GDP per capita PPP distance between origin country and Israel.,World Bank/Maddison source-consistent GDP gap feature table,Origin or Israel macroeconomic context.
+gdp_gap_source_flag,Administrative variables,Administrative,object,Source/provenance flag for gdp gap source flag.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+source_consistency_status,Administrative variables,Administrative,object,Source consistency status.,all_features_by_id.csv.zip; Post-Aliyah service/macro all-features ZIP,"Codes, labels, source flags, or provenance metadata."
+gdp_gap_missing_flag,Pre-Aliyah features,Economic,bool,Missingness indicator for gdp_gap.,Derived during feature consolidation or retained from source feature table,Origin or Israel macroeconomic context.
+jewish_population_size,Pre-Aliyah features,Community,float64,Core Jewish population size in the immigrant's origin country/entity.,AJYB/DellaPergola/Berman Jewish DataBank-derived feature table,Origin-country Jewish community size/context.
+jewish_population_log,Pre-Aliyah features,Community,float64,Log-transformed Jewish community population size.,AJYB/DellaPergola/Berman Jewish DataBank-derived feature table,Origin-country Jewish community size/context.
+jewish_community_source,Administrative variables,Administrative,object,Source/provenance flag for jewish community source.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+jewish_community_source_flag,Administrative variables,Administrative,object,Source/provenance flag for jewish community source flag.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+jewish_community_missing_flag,Pre-Aliyah features,Community,bool,Missingness indicator for jewish_community.,Derived during feature consolidation or retained from source feature table,Origin-country Jewish community size/context.
+jewish_community_approximation_flag,Pre-Aliyah features,Community,bool,Approximation indicator for jewish_community.,Retained from source feature table,Origin-country Jewish community size/context.
+passport_strength_score,Pre-Aliyah features,Mobility,float64,Origin-country passport mobility/visa-free access score.,DEMIG VISA/IATA TIM and Henley Passport Index artifacts,Mobility and passport-strength construct.
+passport_strength_source,Administrative variables,Administrative,object,Source/provenance flag for passport strength source.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+passport_source_flag,Administrative variables,Administrative,object,Source/provenance flag for passport source flag.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+antisemitism_score,Pre-Aliyah features,Social Risk,float64,Origin-country antisemitism environment score.,ADL Global 100 2014 with documented approximations,Origin-country antisemitism environment construct.
+antisemitism_source,Administrative variables,Administrative,object,Source/provenance flag for antisemitism source.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+antisemitism_source_flag,Administrative variables,Administrative,object,Source/provenance flag for antisemitism source flag.,Retained from source feature table,"Codes, labels, source flags, or provenance metadata."
+antisemitism_missing_flag,Pre-Aliyah features,Social Risk,bool,Missingness indicator for antisemitism.,Derived during feature consolidation or retained from source feature table,Origin-country antisemitism environment construct.
+antisemitism_approximation_flag,Pre-Aliyah features,Social Risk,bool,Approximation indicator for antisemitism.,Retained from source feature table,Origin-country antisemitism environment construct.
+passport_strength_missing_flag,Pre-Aliyah features,Mobility,bool,Missingness indicator for passport_strength.,Derived during feature consolidation or retained from source feature table,Mobility and passport-strength construct.

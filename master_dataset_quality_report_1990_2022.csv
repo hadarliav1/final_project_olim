@@ -1,0 +1,102 @@
+column,missing_count,missing_percentage,data_type,distinct_value_count
+immigrant_id,0,0.0,int64,1628784
+שנת עליה,0,0.0,int64,33
+שנת לידה,0,0.0,int64,135
+מגדר,0,0.0,object,2
+סוג משפחה,20,0.0012279099008831128,object,8
+קוד ארץ מוצא,18,0.0011051189107948015,float64,187
+ארץ מוצא,0,0.0,object,189
+קוד מקצוע,2375,0.14581430072986964,float64,652
+מקצוע ממערכת עולים,2375,0.14581430072986964,object,652
+קורסים ללא ואוצרים,0,0.0,int64,2
+שנת סיוע קורסים ללא ואוצרים,1506654,92.50176819025727,float64,45
+קוד קורס ללא ואוצ'ר,1566352,96.16695645340327,float64,321
+תיאור קורס ללא ואוצ'ר,1566352,96.16695645340327,object,313
+קידום העסקה,0,0.0,int64,2
+קידום העסקה שנת ביצוע אחרון,1621078,99.52688631518973,float64,25
+פניה למרכז תעסוקה,0,0.0,int64,2
+שנת סיוע מקסימלית במרכז תעסוקה,1611204,98.92066719712375,float64,15
+בקשה לואוצר,0,0.0,int64,2
+שנה אחרונה של בקשה לואוצר,1605843,98.59152594819203,float64,18
+קוד קורס,1601483,98.32384158979951,float64,1717
+תיאור קורס,1601483,98.32384158979951,object,1674
+סיוע משלים לקורסים,0,0.0,int64,2
+שנת סיוע משלים לקורסים,1521863,93.43553227438383,float64,43
+הבטחת הכנסה,0,0.0,int64,2
+שנת סיוע הבטחת הכנסה,1275239,78.293929704614,float64,43
+סיוע לאומן,0,0.0,int64,2
+שנת ביצוע מקסימלית לסיוע לאומן,1616475,99.24428285150148,float64,37
+עברית מתקדמת,0,0.0,int64,2
+עברית מתקדמת שנת ביצוע,1587434,97.46129627992416,float64,38
+קיום בקשה ליזמות,0,0.0,int64,2
+שנת בקשה אחרון ביזמות,1567614,96.244437568149,float64,27
+מנהל הסטודנטים,0,0.0,int64,2
+שנת סיוע אחרונה מנהל הסטודנטים,1563826,96.01187143292174,float64,28
+האם עזב?,0,0.0,int64,2
+שנת עזיבה,1332537,81.81176877965403,float64,36
+source_file,0,0.0,object,32
+aliyah_year,0,0.0,int64,33
+leave_year,1332537,81.81176877965403,float64,36
+macro_window_end_year,0,0.0,int64,36
+inflation_pct_at_aliyah,0,0.0,float64,33
+unemployment_pct_at_aliyah,0,0.0,float64,33
+avg_inflation_pct_first5yr,0,0.0,float64,164
+avg_unemployment_pct_first5yr,0,0.0,float64,162
+inflation_pct_at_window_end,0,0.0,float64,36
+unemployment_pct_at_window_end,0,0.0,float64,36
+inflation_trend_improving,28357,1.7409920529671215,float64,3
+unemployment_trend_improving,28357,1.7409920529671215,float64,3
+age_at_aliyah,0,0.0,int64,113
+profession_bucket,2375,0.14581430072986964,float64,10
+emp_weight_age,406492,24.956777571488914,float64,6
+emp_weight_sex,0,0.0,float64,2
+emp_weight_profession,2375,0.14581430072986964,float64,8
+emp_weight_family,20,0.0012279099008831128,float64,4
+implied_employability_score,406503,24.9574529219344,float64,350
+num_services_used,0,0.0,int64,9
+n_services_scored,0,0.0,int64,9
+mean_service_typicality,1085641,66.65346663523218,float64,39063
+mean_service_typicality_filled,0,0.0,float64,39064
+used_voucher_less_courses,0,0.0,int64,2
+used_employment_promotion,0,0.0,int64,2
+used_employment_center_referral,0,0.0,int64,2
+used_voucher_request,0,0.0,int64,2
+used_supplementary_courses_aid,0,0.0,int64,2
+used_income_guarantee,0,0.0,int64,2
+used_artist_aid,0,0.0,int64,2
+used_advanced_hebrew,0,0.0,int64,2
+used_entrepreneurship_request,0,0.0,int64,2
+used_student_authority,0,0.0,int64,2
+typicality_voucher_less_courses,0,0.0,float64,561
+typicality_employment_promotion,0,0.0,float64,400
+typicality_employment_center_referral,0,0.0,float64,427
+typicality_voucher_request,0,0.0,float64,442
+typicality_supplementary_courses_aid,0,0.0,float64,503
+typicality_income_guarantee,0,0.0,float64,544
+typicality_artist_aid,0,0.0,float64,460
+typicality_advanced_hebrew,0,0.0,float64,509
+typicality_entrepreneurship_request,0,0.0,float64,527
+typicality_student_authority,0,0.0,float64,310
+gdp_origin_ppp,21197,1.301400308450967,float64,2755
+gdp_source_flag,0,0.0,object,3
+gdp_missing_flag,0,0.0,bool,2
+gdp_gap_ratio,21197,1.301400308450967,float64,2724
+gdp_gap_absolute,21197,1.301400308450967,float64,2724
+gdp_gap_source_flag,0,0.0,object,3
+source_consistency_status,0,0.0,object,2
+gdp_gap_missing_flag,0,0.0,bool,2
+jewish_population_size,5470,0.33583335789153135,float64,77
+jewish_population_log,5470,0.33583335789153135,float64,77
+jewish_community_source,0,0.0,object,3
+jewish_community_source_flag,0,0.0,object,8
+jewish_community_missing_flag,0,0.0,bool,2
+jewish_community_approximation_flag,0,0.0,bool,2
+passport_strength_score,179909,11.045602117898998,float64,193
+passport_strength_source,179909,11.045602117898998,object,3
+passport_source_flag,179909,11.045602117898998,object,2
+antisemitism_score,3664,0.22495309384178624,float64,53
+antisemitism_source,3664,0.22495309384178624,object,2
+antisemitism_source_flag,3664,0.22495309384178624,object,15
+antisemitism_missing_flag,0,0.0,bool,2
+antisemitism_approximation_flag,0,0.0,bool,2
+passport_strength_missing_flag,0,0.0,bool,2

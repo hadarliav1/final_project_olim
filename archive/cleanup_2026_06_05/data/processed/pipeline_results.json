@@ -1,0 +1,23 @@
+[
+  {
+    "feature_name": "family_cell_type",
+    "output_path": "data/features/family_cell_type.csv",
+    "rows": 1628784,
+    "status": "built",
+    "message": "source column only"
+  },
+  {
+    "feature_name": "gdp_pre_aliyah_features",
+    "output_path": "data/features/gdp_pre_aliyah_features.csv",
+    "rows": 1628784,
+    "status": "built",
+    "message": "rolling_3yr_pre_aliyah"
+  },
+  {
+    "feature_name": "gdp_pre_aliyah_features_harmonized",
+    "output_path": "data/features/gdp_pre_aliyah_features_harmonized.csv",
+    "rows": 1628784,
+    "status": "built",
+    "message": "world_bank_with_maddison_historical_layer"
+  }
+]

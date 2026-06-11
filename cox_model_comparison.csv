@@ -1,0 +1,7 @@
+model,rows_used,events,censored,concordance_index,partial_aic,log_likelihood,num_coefficients,ph_violations_p_lt_0_05,service_mode,strata,time_interactions,interpretability,recommended
+Model 1 - Baseline Cox,1628784,219995,1408789,0.7174873473496403,6058849.677689257,-3029385.8388446285,39,14,individual,,,High: direct hazard-ratio interpretation,False
+Model 2 - Time interactions + categorical strata,1628784,219995,1408789,0.6329150316504563,4651916.890980244,-2325932.445490122,26,9,individual,"family_type, profession_bucket","age_at_aliyah, gdp_gap_ratio, implied_employability_score, unemployment_pct_at_aliyah","Medium: better PH handling, but interaction HRs require careful explanation",True
+Model 3A - Reduced macro without inflation,1628784,219995,1408789,0.7126749341010034,6065152.523850174,-3032538.261925087,38,15,individual,,,High: simpler macro specification,False
+Model 3B - Reduced macro without unemployment,1628784,219995,1408789,0.7155810467199545,6063263.929278651,-3031593.9646393256,38,16,individual,,,High: simpler macro specification,False
+Model 3C - Reduced macro without inflation and unemployment,1628784,219995,1408789,0.7095492460204406,6073603.934163287,-3036764.9670816436,37,16,individual,,,High: simpler macro specification,False
+Model 4 - Service intensity sensitivity,1628784,219995,1408789,0.713381016990487,6063233.514718466,-3031586.757359233,30,9,intensity,,,"High for services, lower service detail",False

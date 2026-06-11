@@ -1,0 +1,25 @@
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Local environments and notebooks checkpoints
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large or sensitive data artifacts
+data/**/*.csv
+data/**/*.zip
+data/**/*.xlsx
+archive/**/*.csv
+archive/**/*.zip
+archive/**/*.xlsx
+*.zip
+
+# Master and row-level analytical datasets
+master_analysis_dataset_*.csv
+all_features_by_id.csv
+all_features_by_id.csv.zip
+
+# Keep derived reports, code, docs, and figures tracked.

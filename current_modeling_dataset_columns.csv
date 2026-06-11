@@ -1,0 +1,102 @@
+column_order,column_name,feature_group,conceptual_cluster,redundancy_decision,mentioned_in_final_modeling_feature_set_md,in_propensity_score_model,in_hazard_model,is_outcome_or_survival_field,is_in_model_ready_dataset,would_accidentally_enter_if_all_columns_used,audit_note
+1,immigrant_id,ID fields,Identifier,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+2,original_aliyah_year,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+3,birth_year,Post-Aliyah features,Demographic,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+4,gender,Post-Aliyah features,Demographic,KEEP,True,True,True,False,True,False,Approved for model-ready dataset.
+5,family_type,Post-Aliyah features,Demographic,KEEP,True,True,True,False,True,False,Approved for model-ready dataset.
+6,origin_country_code,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+7,origin_country,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+8,profession_code,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+9,profession_description,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+10,used_courses_without_vouchers_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+11,courses_without_vouchers_assistance_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+12,course_without_voucher_code,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+13,course_without_voucher_description,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+14,used_employment_promotion_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+15,employment_promotion_last_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+16,used_employment_center_referral_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+17,employment_center_latest_assistance_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+18,used_voucher_request_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+19,voucher_request_last_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+20,voucher_course_code,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+21,voucher_course_description,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+22,used_supplementary_courses_aid_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+23,supplementary_courses_aid_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+24,used_income_guarantee_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+25,income_guarantee_assistance_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+26,used_artist_aid_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+27,artist_aid_latest_execution_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+28,used_advanced_hebrew_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+29,advanced_hebrew_execution_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+30,used_entrepreneurship_request_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+31,entrepreneurship_request_last_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+32,used_student_authority_original,Treatment variables,Services,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+33,student_authority_last_assistance_year,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+34,left_israel_original,Outcome variables,Outcome,REMOVE_FROM_MODELING,True,False,False,True,True,False,Approved for model-ready dataset.
+35,original_leave_year,Outcome variables,Outcome,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+36,source_file,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+37,aliyah_year,Post-Aliyah features,Temporal,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+38,leave_year,Outcome variables,Outcome,REMOVE_FROM_MODELING,True,False,False,True,True,False,Approved for model-ready dataset.
+39,macro_window_end_year,Post-Aliyah features,Economic,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+40,inflation_pct_at_aliyah,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+41,unemployment_pct_at_aliyah,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+42,avg_inflation_pct_first5yr,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+43,avg_unemployment_pct_first5yr,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+44,inflation_pct_at_window_end,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+45,unemployment_pct_at_window_end,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+46,inflation_trend_improving,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+47,unemployment_trend_improving,Post-Aliyah features,Economic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+48,age_at_aliyah,Post-Aliyah features,Demographic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+49,profession_bucket,Post-Aliyah features,Demographic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+50,emp_weight_age,Post-Aliyah features,Demographic,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+51,emp_weight_sex,Post-Aliyah features,Demographic,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+52,emp_weight_profession,Post-Aliyah features,Demographic,KEEP_WITH_CAUTION,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+53,emp_weight_family,Post-Aliyah features,Demographic,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+54,implied_employability_score,Post-Aliyah features,Demographic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+55,num_services_used,Post-Aliyah features,Integration,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+56,n_services_scored,Post-Aliyah features,Integration,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+57,mean_service_typicality,Post-Aliyah features,Integration,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+58,mean_service_typicality_filled,Post-Aliyah features,Integration,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+59,used_voucher_less_courses,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+60,used_employment_promotion,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+61,used_employment_center_referral,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+62,used_voucher_request,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+63,used_supplementary_courses_aid,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+64,used_income_guarantee,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+65,used_artist_aid,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+66,used_advanced_hebrew,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+67,used_entrepreneurship_request,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+68,used_student_authority,Treatment variables,Services,KEEP_WITH_CAUTION,True,False,True,False,True,False,Approved for model-ready dataset.
+69,typicality_voucher_less_courses,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+70,typicality_employment_promotion,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+71,typicality_employment_center_referral,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+72,typicality_voucher_request,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+73,typicality_supplementary_courses_aid,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+74,typicality_income_guarantee,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+75,typicality_artist_aid,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+76,typicality_advanced_hebrew,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+77,typicality_entrepreneurship_request,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+78,typicality_student_authority,Post-Aliyah features,Integration,KEEP,False,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+79,gdp_origin_ppp,Pre-Aliyah features,Economic,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+80,gdp_source_flag,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+81,gdp_missing_flag,Pre-Aliyah features,Economic,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+82,gdp_gap_ratio,Pre-Aliyah features,Economic,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+83,gdp_gap_absolute,Pre-Aliyah features,Economic,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+84,gdp_gap_source_flag,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+85,source_consistency_status,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+86,gdp_gap_missing_flag,Pre-Aliyah features,Economic,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+87,jewish_population_size,Pre-Aliyah features,Community,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+88,jewish_population_log,Pre-Aliyah features,Community,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+89,jewish_community_source,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+90,jewish_community_source_flag,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+91,jewish_community_missing_flag,Pre-Aliyah features,Community,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+92,jewish_community_approximation_flag,Pre-Aliyah features,Community,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+93,passport_strength_score,Pre-Aliyah features,Mobility,KEEP_WITH_CAUTION,True,True,True,False,True,False,Approved for model-ready dataset.
+94,passport_strength_source,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+95,passport_source_flag,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+96,antisemitism_score,Pre-Aliyah features,Social Risk,KEEP,True,True,True,False,True,False,Approved for model-ready dataset.
+97,antisemitism_source,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+98,antisemitism_source_flag,Administrative variables,Administrative,REMOVE_FROM_MODELING,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+99,antisemitism_missing_flag,Pre-Aliyah features,Social Risk,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+100,antisemitism_approximation_flag,Pre-Aliyah features,Social Risk,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.
+101,passport_strength_missing_flag,Pre-Aliyah features,Mobility,SUPPLEMENTARY,True,False,False,False,False,True,Physically present in normalized dataset but excluded from model-ready dataset.

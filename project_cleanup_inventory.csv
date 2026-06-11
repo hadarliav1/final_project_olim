@@ -1,0 +1,260 @@
+file_path,file_type,size,category,reason
+.DS_Store,macos_metadata,6148,DELETE,macOS metadata file; generated automatically and not needed for reproducibility.
+all_features_by_id.csv.zip,zip,31817824,KEEP,Approved post-Aliyah feature dataset used in production merge.
+all_features_by_id_metadata.md,md,9876,KEEP,Metadata for approved post-Aliyah feature dataset.
+archive/master_analysis_dataset_full_population_1990_2025.csv,csv,1593876343,KEEP,Already archived historical artifact; leave in archive.
+cohort_integrity_audit.csv,csv,16225,ARCHIVE,Intermediate cohort audit output.
+cohort_integrity_report.md,md,7029,ARCHIVE,Intermediate cohort audit report.
+column_name_translation_dictionary.csv,csv,11675,KEEP,Final active modeling artifact or current cleanup output.
+column_standardization_report.md,md,3281,ARCHIVE,Column-standardization audit report; preserve with audit artifacts after approval.
+config/pre_aliyah_sources.yaml,yaml,2306,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/external/antisemitism/adl_global100_2014_country_scores.csv,csv,21840,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/external/democracy/electoral_democracy_index_owid.csv,csv,1115469,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/external/democracy/liberal_democracy_index_owid.csv,csv,1073845,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/external/happiness/happiness_cantril_ladder_owid.csv,csv,56835,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/features/antisemitism_pre_aliyah.csv,csv,280349902,KEEP,Production dataset used to build approved master/features.
+data/features/democracy_pre_aliyah.csv,csv,246055284,REVIEW_MANUALLY,Feature table not currently in approved final master; confirm thesis relevance before archiving.
+data/features/family_cell_type.csv,csv,103304910,REVIEW_MANUALLY,Feature table not currently in approved final master; confirm thesis relevance before archiving.
+data/features/gdp_gap_features_harmonized.csv,csv,567504264,KEEP,Production dataset used to build approved master/features.
+data/features/gdp_pre_aliyah_features.csv,csv,228076447,KEEP,Production dataset used to build approved master/features.
+data/features/gdp_pre_aliyah_features_harmonized.csv,csv,166495618,KEEP,Production dataset used to build approved master/features.
+data/features/historical_gdp_features.csv,csv,99949978,KEEP,Production dataset used to build approved master/features.
+data/features/israel_historical_gdp_maddison.csv,csv,5772,KEEP,Production dataset used to build approved master/features.
+data/features/jewish_community_pre_aliyah.csv,csv,456006035,KEEP,Production dataset used to build approved master/features.
+data/features/non_jewish_probability_pre_aliyah.csv,csv,495693502,REVIEW_MANUALLY,Feature table not currently in approved final master; confirm thesis relevance before archiving.
+data/gdp/API_NY.GDP.PCAP.CD_DS2_en_csv_v2_121663.csv,csv,303564,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/gdp/API_NY.GDP.PCAP.PP.KD_DS2_en_csv_v2_1700.csv,csv,213478,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/gdp/Metadata_Country_API_NY.GDP.PCAP.CD_DS2_en_csv_v2_121663.csv,csv,62504,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/gdp/Metadata_Country_API_NY.GDP.PCAP.PP.KD_DS2_en_csv_v2_1700.csv,csv,62504,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/gdp/Metadata_Indicator_API_NY.GDP.PCAP.CD_DS2_en_csv_v2_121663.csv,csv,894,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/gdp/Metadata_Indicator_API_NY.GDP.PCAP.PP.KD_DS2_en_csv_v2_1700.csv,csv,2254,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/jewish_population/1990_World_and_US_Jewish_Population_Analysis_Schmelz_DellaPergola_1992.pdf,pdf,400640,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/jewish_population/API_SP.POP.TOTL_DS2_en_csv_v2_127039.csv,csv,194613,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/jewish_population/Metadata_Country_API_SP.POP.TOTL_DS2_en_csv_v2_127039.csv,csv,62504,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/jewish_population/Metadata_Indicator_API_SP.POP.TOTL_DS2_en_csv_v2_127039.csv,csv,894,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/jewish_population/jewish_population_by_country_wikipedia.html,html,693731,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/mappings/iso2_iso3_crosswalk_TEMPLATE.csv,csv,111,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/mappings/origin_country_manual_review_decisions.csv,csv,16744,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/mappings/origin_country_to_iso3.csv,csv,47200,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/mappings/origin_country_to_iso3_TEMPLATE.csv,csv,242,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/passport_power/README.md,md,947,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/passport_power/demig/demig_passport_power_1990_2005.csv,csv,123705,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/passport_power/demig/demig_visa_full_edition.xlsx,xlsx,27639271,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/passport_power/henley_rank_by_year_2006_2025.csv,csv,124633,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/processed/antisemitism_country_coverage_audit.csv,csv,14358,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_coverage_by_method.csv,csv,1541,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_departure_by_level.csv,csv,314,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_feature_section_correlations.csv,csv,274,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_feature_section_group_summary.csv,csv,435,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_feature_section_validation.csv,csv,221,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_gdp_divergent_country_cases.csv,csv,7780,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_overlap_correlations.csv,csv,401,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/antisemitism_validation_report.csv,csv,320,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/cleaning_report.csv,csv,259,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/country_crosswalk_examples.csv,csv,6648,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/country_crosswalk_manual_review_summary.csv,csv,7059,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/country_crosswalk_unmatched_values.csv,csv,6018,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/country_crosswalk_validation_report.csv,csv,3341,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/democracy_departure_analysis.csv,csv,497,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/democracy_feature_validation_report.csv,csv,1601,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/democracy_overlap_analysis.csv,csv,379,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/democracy_robustness_analysis.csv,csv,696,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/departure_by_jewish_community.csv,csv,532,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/departure_by_jewish_share.csv,csv,548,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/feature_construct_validity_assessment.csv,csv,1097,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/feature_inventory_audit.csv,csv,2327,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/feature_redundancy_matrix.csv,csv,946,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/feature_row_level_validation.csv,csv,991,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/feature_temporal_validity_audit.csv,csv,4180,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/gdp_feature_validation_report.csv,csv,7177,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/gdp_gap_exclusion_analysis.csv,csv,835,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/gdp_gap_population_comparison.csv,csv,1029,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/gdp_gap_population_composition_detail.csv,csv,12706,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/gdp_gap_reconstruction_validation.csv,csv,3961,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/gdp_gap_validation_audit.csv,csv,4538,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/happiness_feasibility_coverage_by_year.csv,csv,822,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/happiness_feasibility_coverage_summary.csv,csv,1259,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/happiness_overlap_assessment.csv,csv,365,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/historical_country_distribution_analysis.csv,csv,59902,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/historical_gdp_feasibility_analysis.csv,csv,2801,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/historical_gdp_source_comparison.csv,csv,3959,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/historical_gdp_validation_report.csv,csv,530,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/immigrants_clean_pre_2023.csv,csv,298678923,KEEP,Production dataset used to build approved master/features.
+data/processed/jewish_community_missing_rows_detail.csv,csv,13513,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/jewish_community_overlap_analysis.csv,csv,874,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/jewish_community_validation_report.csv,csv,1721,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/jewish_rarity_quintile_decile_results.csv,csv,16048,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_rarity_representation_assessment.csv,csv,2614,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_country_scatter_data.csv,csv,5685,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_current_group_top_origins.csv,csv,8028,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_decile_robustness.csv,csv,1405,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_feature_decision_scorecard.csv,csv,1585,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_major_origin_temporal_audit.csv,csv,2026,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_origin_year_assignment_detail.csv,csv,211321,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_partial_correlations.csv,csv,698,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_quintile_robustness.csv,csv,795,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_temporal_assignment_methods.csv,csv,276,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_temporal_distance_buckets.csv,csv,288,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_temporal_validity_summary.csv,csv,1483,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/jewish_share_uniqueness_analysis.csv,csv,3801,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/major_jewish_communities_departure_patterns.csv,csv,1189,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/master_feature_dataset_audit.csv,csv,779,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/master_pre_aliyah_feature_dataset.csv,csv,684600813,KEEP,Production dataset used to build approved master/features.
+data/processed/non_jewish_probability_major_origin_context.csv,csv,797,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/non_jewish_probability_overlap_analysis.csv,csv,652,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/non_jewish_probability_validation_report.csv,csv,1188,REVIEW_MANUALLY,Processed artifact for non-approved or appendix feature; review before archiving.
+data/processed/passport_strength_demig_duplicate_code_years.csv,csv,220223,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_demig_recovered_rows.csv,csv,52209269,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_departure_by_level.csv,csv,297,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_feature_value_scorecard.csv,csv,425,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_historical_entities.csv,csv,305,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_historical_entity_check.csv,csv,378,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_incremental_information.csv,csv,416,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_invalid_zero_rows.csv,csv,4404,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_maximum_coverage_summary.csv,csv,268,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_missing_by_country.csv,csv,41161,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_missing_by_year.csv,csv,1965,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_missing_countries.csv,csv,3280,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_missing_impact_cohorts.csv,csv,411,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_missing_years.csv,csv,328,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_overlap_correlations.csv,csv,536,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_reconstruction_robustness.csv,csv,1073,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_redundancy_analysis_sample.csv,csv,173568279,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_redundancy_country_year_divergence.csv,csv,87172,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_remaining_missing_after_reconstruction.csv,csv,7734,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_remaining_missing_origin_analysis.csv,csv,3284,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_remaining_missing_year_analysis.csv,csv,2213,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_source_breakdown.csv,csv,304,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_top30_missing_aliyah_years.csv,csv,1453,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_top30_missing_origin_countries.csv,csv,1941,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_validation_metrics.csv,csv,362,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_within_gdp_departure_rates.csv,csv,1001,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/passport_strength_within_gdp_effect_sizes.csv,csv,353,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/processed/pipeline_results.json,json,637,ARCHIVE,Intermediate processed validation/debugging artifact.
+data/processed/revised_antisemitism_departure_by_level.csv,csv,376,ARCHIVE,Intermediate validation/investigation output for an approved feature; preserve for reproducibility.
+data/raw/maddison/download_manifest.csv,csv,514,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/raw/maddison/mpd2023_web.xlsx,xlsx,4903804,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/raw/world_bank/API_NY.GDP.PCAP.PP.KD_DS2_en_csv.zip,zip,92339,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/raw/world_bank/download_manifest.csv,csv,366,KEEP,Source/config/mapping data needed for reproducibility or approved feature generation.
+data/unified_dataset.csv,csv,257064699,KEEP,Production dataset used to build approved master/features.
+docs/antisemitism_environment_index_summary.md,md,8578,KEEP,Documentation for approved feature methodology/source governance.
+docs/antisemitism_feature_section_summary.md,md,2865,KEEP,Documentation for approved feature methodology/source governance.
+docs/antisemitism_historical_feasibility_memo.md,md,1069,KEEP,Documentation for approved feature methodology/source governance.
+docs/antisemitism_interpretation_memo.md,md,1026,KEEP,Documentation for approved feature methodology/source governance.
+docs/antisemitism_revision_summary.md,md,1101,KEEP,Documentation for approved feature methodology/source governance.
+docs/antisemitism_source_evaluation_memo.md,md,1250,KEEP,Documentation for approved feature methodology/source governance.
+docs/democracy_feature_assessment.md,md,2606,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/democracy_source_evaluation.md,md,3317,KEEP,Documentation for approved feature methodology/source governance.
+docs/feature_source_review.md,md,3421,KEEP,Documentation for approved feature methodology/source governance.
+docs/final_feature_governance_review.md,md,5112,KEEP,Documentation for approved feature methodology/source governance.
+docs/gdp_gap_historical_reconstruction_summary.md,md,3918,KEEP,Documentation for approved feature methodology/source governance.
+docs/gdp_gap_validation_summary.md,md,3777,KEEP,Documentation for approved feature methodology/source governance.
+docs/happiness_feasibility_assessment.md,md,1336,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/happiness_feature_value_recommendation.md,md,2182,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/happiness_source_evaluation.md,md,2086,KEEP,Documentation for approved feature methodology/source governance.
+docs/historical_country_methodology_assessment.md,md,15699,ARCHIVE,Historical source evaluation or investigation memo; preserve outside active workspace.
+docs/historical_gdp_presentation_explanation.md,md,1213,KEEP,Documentation for approved feature methodology/source governance.
+docs/historical_gdp_reconstruction_methodology.md,md,13453,KEEP,Documentation for approved feature methodology/source governance.
+docs/jewish_community_feature_assessment.md,md,2760,KEEP,Documentation for approved feature methodology/source governance.
+docs/jewish_rarity_representation_assessment.md,md,2550,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/jewish_share_final_methodological_assessment.md,md,8265,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/jewish_share_robustness_audit.md,md,4702,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/jewish_share_temporal_validation_audit.md,md,4130,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/non_jewish_probability_feature_assessment.md,md,2031,REVIEW_MANUALLY,Documentation for non-approved or appendix feature; confirm thesis narrative need.
+docs/passport_strength_feature_value_assessment.md,md,8839,KEEP,Documentation for approved feature methodology/source governance.
+docs/passport_strength_full_coverage_audit.md,md,10259,KEEP,Documentation for approved feature methodology/source governance.
+docs/passport_strength_methodology_plan.md,md,12468,KEEP,Documentation for approved feature methodology/source governance.
+docs/passport_strength_redundancy_assessment.md,md,10363,KEEP,Documentation for approved feature methodology/source governance.
+docs/passport_strength_slide_interpretation.md,md,1118,KEEP,Documentation for approved feature methodology/source governance.
+docs/passport_strength_validation_summary.md,md,3178,KEEP,Documentation for approved feature methodology/source governance.
+docs/pre_aliyah_feature_engineering_methodology.md,md,35258,KEEP,Documentation for approved feature methodology/source governance.
+docs/source_evaluation_memo.md,md,2002,KEEP,Documentation for approved feature methodology/source governance.
+feature_merge_integrity.csv,csv,4294,ARCHIVE,Certification audit output; preserve but remove from active modeling root after approval.
+feature_merge_inventory.csv,csv,6199,ARCHIVE,Obsolete merge inventory from earlier master build.
+master_analysis_dataset_1990_2022.csv,csv,1543498270,ARCHIVE,Older unstandardized master dataset; superseded for active modeling by standardized master.
+master_analysis_dataset_1990_2022_standardized.csv,csv,1543498181,KEEP,Final active modeling artifact or current cleanup output.
+master_dataset_build_log.md,md,1847,ARCHIVE,Older/full-population build log superseded by 1990-2022 build log.
+master_dataset_build_log_1990_2022.md,md,2554,KEEP,Final 1990-2022 master dataset build log.
+master_dataset_quality_report.csv,csv,5311,ARCHIVE,Older/full-population quality report superseded by 1990-2022 artifacts.
+master_dataset_quality_report_1990_2022.csv,csv,5094,KEEP,Final 1990-2022 master quality report.
+master_feature_coverage_summary.csv,csv,3184,ARCHIVE,Older/full-population coverage report superseded by 1990-2022 and cleanup inventory.
+master_feature_coverage_summary_1990_2022.csv,csv,2982,KEEP,Final 1990-2022 feature coverage summary.
+master_feature_dictionary.csv,csv,13817,KEEP,Final active modeling artifact or current cleanup output.
+merge_integrity_audit.md,md,4409,ARCHIVE,Certification audit output; preserve but remove from active modeling root after approval.
+merge_integrity_summary.csv,csv,10748,ARCHIVE,Certification audit output; preserve but remove from active modeling root after approval.
+outputs/.DS_Store,macos_metadata,6148,DELETE,macOS metadata file; generated automatically and not needed for reproducibility.
+outputs/figures/.DS_Store,macos_metadata,6148,DELETE,macOS metadata file; generated automatically and not needed for reproducibility.
+outputs/figures/gdp_gap_validation/gdp_gap_historical_reconstruction_coverage.png,png,80726,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/gdp_gap_validation/inclusion_exclusion_departure_rates.png,png,72064,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_antisemitism/antisemitism_departure_rates_final.png,png,135611,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_antisemitism/antisemitism_gdp_overlap_final.png,png,146639,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_antisemitism/departure_rate_by_antisemitism_level.png,png,122637,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_antisemitism/revised_antisemitism_visual.png,png,168840,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_democracy/democracy_visual_1.png,png,112001,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_democracy/democracy_visual_2.png,png,104329,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_gdp/departure_rate_by_simple_gdp_level.png,png,142243,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp/gdp_presentation_explanation.md,md,1268,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp/gdp_visualization_index.md,md,3880,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp/origin_gdp_by_aliyah_period_and_outcome.png,png,153323,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp/top_origin_countries_gdp_and_departure.png,png,179414,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp_gap/gdp_gap_main_chart_stats.csv,csv,795,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp_gap/gdp_gap_main_presentation_chart.png,png,229156,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp_gap/gdp_gap_presentation_interpretation.md,md,1968,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_gdp_gap/gdp_gap_visualization_index.md,md,835,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_jewish_community/jewish_community_final_visual_1.png,png,117586,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_jewish_community/jewish_community_final_visual_2.png,png,222046,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_non_jewish_probability/jewish_rarity_best_representation.png,png,135720,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_non_jewish_probability/jewish_share_country_composition_scatter.png,png,287668,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_non_jewish_probability/non_jewish_probability_visual_1.png,png,113602,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_non_jewish_probability/non_jewish_probability_visual_2.png,png,287668,REVIEW_MANUALLY,Visualization for non-approved or appendix feature; review before archiving.
+outputs/figures/pre_aliyah_passport/passport_strength_final_visual.png,png,245223,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+outputs/figures/pre_aliyah_passport/passport_strength_visual.png,png,331382,KEEP,Approved feature visualization/asset explicitly protected by cleanup requirements.
+random_merge_validation.csv,csv,262,ARCHIVE,Certification audit output; preserve but remove from active modeling root after approval.
+src/__pycache__/analyze_historical_country_distribution.cpython-312.pyc,pyc,7135,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/analyze_historical_gdp_feasibility.cpython-312.pyc,pyc,5471,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/apply_country_manual_review.cpython-312.pyc,pyc,4243,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/audit_gdp_gap_validation.cpython-312.pyc,pyc,30955,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/audit_passport_strength_coverage.cpython-312.pyc,pyc,20939,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_country_crosswalk.cpython-312.pyc,pyc,9944,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_gdp_gap_interpretation_visuals.cpython-312.pyc,pyc,20134,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_gdp_interpretation_visuals.cpython-312.pyc,pyc,24474,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_gdp_pre_aliyah_features.cpython-312.pyc,pyc,21268,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_historical_gdp_reconstruction.cpython-312.pyc,pyc,16630,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/build_master_analysis_dataset.cpython-312.pyc,pyc,21011,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/pre_aliyah_pipeline.cpython-312.pyc,pyc,20361,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/rebuild_gdp_gap_historical_israel.cpython-312.pyc,pyc,31874,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/__pycache__/write_country_manual_review_summary.cpython-312.pyc,pyc,5730,DELETE,Python bytecode cache; generated automatically from source scripts.
+src/analyze_historical_country_distribution.py,py,5195,ARCHIVE,Exploratory/assessment script; preserve but remove from active source set if stable.
+src/analyze_historical_gdp_feasibility.py,py,6355,KEEP,Approved feature audit/build support script; preserve feature-generation asset.
+src/apply_country_manual_review.py,py,3547,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/assess_happiness_feature_value.py,py,14868,REVIEW_MANUALLY,Analysis script for non-approved or appendix feature; review before archiving.
+src/assess_jewish_rarity_representations.py,py,13367,REVIEW_MANUALLY,Analysis script for non-approved or appendix feature; review before archiving.
+src/assess_passport_strength_feature_value.py,py,20727,KEEP,Approved feature audit/build support script; preserve feature-generation asset.
+src/audit_cohort_integrity.py,py,13021,ARCHIVE,Audit script from iterative validation; preserve outside active workspace if not rerun regularly.
+src/audit_gdp_gap_validation.py,py,24615,KEEP,Approved feature audit/build support script; preserve feature-generation asset.
+src/audit_jewish_share_robustness.py,py,15593,ARCHIVE,Audit script from iterative validation; preserve outside active workspace if not rerun regularly.
+src/audit_jewish_share_temporal_validity.py,py,8730,ARCHIVE,Audit script from iterative validation; preserve outside active workspace if not rerun regularly.
+src/audit_passport_strength_coverage.py,py,17393,KEEP,Approved feature audit/build support script; preserve feature-generation asset.
+src/build_antisemitism_feature_section.py,py,13829,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_antisemitism_pre_aliyah.py,py,29020,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_country_crosswalk.py,py,7218,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_democracy_pre_aliyah_feature.py,py,22481,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_gdp_gap_interpretation_visuals.py,py,14030,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_gdp_interpretation_visuals.py,py,18602,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_gdp_pre_aliyah_features.py,py,17699,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_historical_gdp_reconstruction.py,py,14022,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_jewish_community_feature.py,py,30484,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_master_analysis_dataset.py,py,15912,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_master_analysis_dataset_1990_2022.py,py,10284,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_non_jewish_probability_feature.py,py,19617,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_passport_antisemitism_visual_section.py,py,25597,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/build_passport_strength_final_visual.py,py,11987,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/certify_master_dataset_1990_2022.py,py,30516,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/finalize_jewish_share_methodological_decision.py,py,16223,REVIEW_MANUALLY,Analysis script for non-approved or appendix feature; review before archiving.
+src/plan_project_cleanup.py,py,14353,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/pre_aliyah_pipeline.py,py,14923,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/rebuild_gdp_gap_historical_israel.py,py,28116,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/render_jewish_community_outputs.py,py,15265,KEEP,Approved feature audit/build support script; preserve feature-generation asset.
+src/run_pre_aliyah_feature_governance_audit.py,py,30246,REVIEW_MANUALLY,Script role is unclear from filename; review before cleanup action.
+src/standardize_column_names_1990_2022.py,py,12282,KEEP,"Feature-generation, build, merge, standardization, or certification script."
+src/write_country_manual_review_summary.py,py,5159,ARCHIVE,Exploratory/assessment script; preserve but remove from active source set if stable.

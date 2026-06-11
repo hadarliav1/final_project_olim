@@ -1,0 +1,21 @@
+feature_name,presentation_label,vif,vif_flag,calculation_note
+aliyah_year,Aliyah year,10.509146347457742,>10,Final numeric candidate matrix; median imputation; ordinary inverse.
+passport_strength_score,Passport strength,5.62599666871164,>5,Final numeric candidate matrix; median imputation; ordinary inverse.
+unemployment_pct_at_aliyah,Unemployment at Aliyah,5.590811811285755,>5,Final numeric candidate matrix; median imputation; ordinary inverse.
+gdp_gap_ratio,GDP gap ratio,3.3388448250827807,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+inflation_pct_at_aliyah,Inflation at Aliyah,3.2705244377848386,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+mean_service_typicality_filled,Service timing typicality,2.3179266845228614,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_income_guarantee,Income guarantee,2.0817355740573,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_voucher_less_courses,Courses without vouchers,1.6710142412225533,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+jewish_population_log,Jewish community size (log),1.626119529837146,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_advanced_hebrew,Advanced Hebrew,1.5091424695231779,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+antisemitism_score,Antisemitism index,1.4391023568420487,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_supplementary_courses_aid,Supplementary course aid,1.4331539067623387,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+implied_employability_score,Employability score,1.1719808273017518,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+age_at_aliyah,Age at Aliyah,1.1206177011395206,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_entrepreneurship_request,Entrepreneurship request,1.1064042835064776,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_voucher_request,Voucher request,1.1036860530862984,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_employment_center_referral,Employment center referral,1.1019425633004036,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_student_authority,Student Authority,1.094682470949915,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_artist_aid,Artist aid,1.0511874853645005,ok,Final numeric candidate matrix; median imputation; ordinary inverse.
+used_employment_promotion,Employment promotion,1.0361128800051307,ok,Final numeric candidate matrix; median imputation; ordinary inverse.

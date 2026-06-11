@@ -1,0 +1,56 @@
+# Source registry for pre-Aliyah feature engineering.
+# Paths are intentionally explicit. Do not replace missing datasets with
+# manually hard-coded values inside Python code.
+
+raw_immigrants: data/unified_dataset.csv
+processed_immigrants: data/processed/immigrants_clean_pre_2023.csv
+cleaning_report: data/processed/cleaning_report.csv
+
+mappings:
+  origin_country_to_iso3: data/mappings/origin_country_to_iso3.csv
+  iso2_to_iso3: data/mappings/iso2_iso3_crosswalk.csv
+
+features:
+  family_cell_type:
+    output: data/features/family_cell_type.csv
+
+  gdp_per_capita_ppp:
+    # Required indicator: World Bank WDI NY.GDP.PCAP.PP.KD
+    input: data/gdp/API_NY.GDP.PCAP.PP.KD_DS2_en_csv_v2_1700.csv
+    output: data/features/gdp_pre_aliyah_features.csv
+    year_strategy: rolling_3yr_pre_aliyah
+
+  gdp_gap_israel:
+    # Uses the same PPP constant international-dollar source as gdp_per_capita_ppp.
+    output: data/features/gdp_pre_aliyah_features.csv
+    year_strategy: rolling_3yr_pre_aliyah
+
+  passport_strength:
+    henley_2006_2025: data/passport_power/henley_rank_by_year_2006_2025.csv
+    demig_1990_2005: data/passport_power/demig/demig_passport_power_1990_2005.csv
+    output: data/features/passport_strength.csv
+    year_strategy: nearest_previous_year
+
+  jewish_community_size:
+    # Expected columns: origin_iso3, year, jewish_population, source_name
+    input: data/jewish_population/jewish_population_by_country_year.csv
+    output: data/features/jewish_community_size.csv
+    year_strategy: nearest_previous_year
+
+  happiness_index:
+    # Expected columns: origin_iso3, year, happiness_score, source_name
+    input: data/happiness/world_happiness_country_year.csv
+    output: data/features/happiness_index.csv
+    year_strategy: rolling_3yr_pre_aliyah
+
+  antisemitism_index:
+    # Expected columns: origin_iso3, year, antisemitism_index, source_name
+    input: data/antisemitism/adl_global100_country_year.csv
+    output: data/features/antisemitism_index.csv
+    year_strategy: nearest_previous_year
+
+  non_jewish_population_share:
+    # Uses jewish_community_size input plus World Bank total population.
+    total_population_input: data/jewish_population/API_SP.POP.TOTL_DS2_en_csv_v2_127039.csv
+    output: data/features/non_jewish_population_share.csv
+    year_strategy: nearest_previous_year
